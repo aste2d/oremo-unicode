@@ -1,5 +1,7 @@
 # OREMO Unicode 版 (3.0-b190106-U2)
 
+[![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/6eBVR7hUPg) [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aste2d/oremo-unicode) [![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/aste2d)
+
 UTAU 音源录音软件 **OREMO 3.0-b190106** 的完全重写版（Python + Tk）。
 在保持原版界面、功能、设置窗口和文件格式兼容的前提下，解决了原版在简体中文
 Windows 上的乱码问题。
